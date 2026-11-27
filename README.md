@@ -1,13 +1,15 @@
 # Redfin Scraper
 
 [![CI](https://github.com/ScrapeUnblocker/redfin-scraper/actions/workflows/ci.yml/badge.svg)](https://github.com/ScrapeUnblocker/redfin-scraper/actions/workflows/ci.yml)
-[![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/)
+[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Powered by ScrapeUnblocker](https://img.shields.io/badge/powered%20by-ScrapeUnblocker-orange.svg)](https://scrapeunblocker.com/?utm_source=github&utm_medium=integration&utm_campaign=example-repos)
 
 Scrape **Redfin** into clean JSON or CSV. It covers homes for sale, recently sold homes, rentals, full property details (Redfin Estimate, tax and price history, schools, climate risk) and housing-market stats. It ships as a CLI and a Python library.
 
 **Powered by [ScrapeUnblocker](https://scrapeunblocker.com/?utm_source=github&utm_medium=integration&utm_campaign=example-repos).** Every page is fetched through the ScrapeUnblocker `getPageSource` API, which returns Redfin's fully rendered page, so you don't run a browser or manage blocks yourself.
+
+Want the new listings of your saved searches every hour, sent to Telegram, Discord, Slack, email or a Google Sheet? See [property-listing-alerts](https://github.com/ScrapeUnblocker/property-listing-alerts).
 
 ```bash
 redfin-scraper search "Austin, TX" --beds 3 --max-price 600k --format table
@@ -60,7 +62,7 @@ Get an API key at [scrapeunblocker.com](https://scrapeunblocker.com/?utm_source=
 export SCRAPEUNBLOCKER_KEY=your_key_here
 ```
 
-Requires Python 3.9+. The only runtime dependency is the official [`scrapeunblocker`](https://docs.scrapeunblocker.com/sdks/python?utm_source=github&utm_medium=integration&utm_campaign=example-repos) SDK.
+Requires Python 3.11+. The only runtime dependency is the official [`scrapeunblocker`](https://docs.scrapeunblocker.com/sdks/python?utm_source=github&utm_medium=integration&utm_campaign=example-repos) SDK.
 
 ## CLI usage
 
@@ -292,7 +294,7 @@ make format    # ruff format .
 make test      # pytest -q
 ```
 
-The tests run fully offline. They use a fake client and trimmed snapshots of real Redfin page data (agent names and phone numbers replaced), so they cost no API credits. CI runs lint and tests on Python 3.9 and 3.12.
+The tests run fully offline. They use a fake client and trimmed snapshots of real Redfin page data (agent names and phone numbers replaced), so they cost no API credits. CI runs lint and tests on Python 3.11 and 3.13.
 
 ## Links
 
